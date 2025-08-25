@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Messina+Sans:wght@300;350;400;500;600;700&display=swap');
 
 :root {
   --background: #ffffff;
@@ -10,6 +12,24 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Custom colors for TokenCreationPopup */
+  --color-popup-bg: #0D0D0E;
+  --color-popup-border: #1F1F22;
+  --color-popup-shadow: #0B0510;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #C8C8C8;
+  --color-text-muted: #8F9393;
+  --color-text-accent: #E0E0E0;
+  --color-purple-light: #9C8BD9;
+  --color-purple-medium: #7D5BF2;
+  --color-purple-dark: #6946E2;
+  --color-blue-dark: #0E3263;
+  --color-blue-hover: #1A4A8A;
+  --color-gray-dark: #1F1F22;
+  --color-gray-hover: #2D2D31;
+  --color-card-bg: #101010;
+  --color-card-border: #2D2D31;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,5 +42,5 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
 }
